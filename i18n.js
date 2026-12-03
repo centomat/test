@@ -217,7 +217,7 @@
 
 
     'idx.buy.title': 'Buy Lucky Shutdown',
-    'idx.buy.ship': 'plus €2.00 shipping',
+    'idx.buy.ship': 'plus €2.90 shipping',
     'idx.buy.f1': 'Card game with 48 cards and rule cards',
     'idx.buy.f2': 'Shipped by Deutsche Post within Germany',
     'idx.buy.f3': 'Delivery time: 2–3 working days',
