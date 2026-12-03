@@ -70,13 +70,14 @@
     'dnk.h1': 'What happens next?',
     'dnk.s1': '<strong>Payment confirmation:</strong> You will shortly receive an email from Stripe confirming your payment. Please also check your spam folder if it doesn’t show up.',
     'dnk.s2': '<strong>Shipping:</strong> We will send your game within <strong>2–3 working days</strong> by Deutsche Post to the delivery address you provided.',
-    'dnk.s3': '<strong>In the parcel</strong> you will find an order confirmation with all details of your purchase and your right of withdrawal.',
+    'dnk.s3': '<strong>Shipping email:</strong> As soon as your game is on its way, we will send you an email with your order summary and the withdrawal information as a PDF.',
     'dnk.h2': 'Questions about your order?',
     'dnk.contact': 'Just write to us at <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>. In the meantime, you can already take a look at the <a href="./#regeln">rules</a>.',
 
     /* ---- Widerrufsbelehrung (verbindlich ist die deutsche Fassung) ---- */
     'wdr.title': 'Right of withdrawal',
     'wdr.lede': 'Consumers have the following statutory right of withdrawal. This translation is provided for convenience; the German version is legally binding.',
+    'wdr.pdf': 'Withdrawal information and form as PDF (German)',
     'wdr.h1': 'Right of withdrawal',
     'wdr.p1': 'You have the right to withdraw from this contract within fourteen days without giving any reason.',
     'wdr.p2': 'The withdrawal period will expire after fourteen days from the day on which you acquire, or a third party other than the carrier and indicated by you acquires, physical possession of the goods.',
