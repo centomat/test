@@ -230,6 +230,7 @@
     'rgl.b.step5': '<strong>Form the draw pile.</strong> All undealt cards form the face-down <span class="term">draw pile</span>. Next to it there is room for the <span class="term">discard pile</span> – which starts empty.',
     'rgl.b.step6': '<strong>Determine the starting player.</strong> In the first game, whoever holds the <strong>lowest regular number card</strong> starts (magic cards do not count; in case of a tie, you decide who starts); he does not have to play that card. From the second game on, the player <strong>to the right of the previous loser</strong> always starts – so the loser plays last.',
     'rgl.b.resultChip': 'Per player at the start: 3 face-down · 3 face-up · 3 in hand',
+    'rgl.b.firstGame': '<strong>First game:</strong> We recommend reading the rules once in full beforehand. To get started, <a href="#spielzug">“How each turn works” and “What may you play?”</a> are enough.',
 
     'rgl.c.title': 'Taking a Turn',
     'rgl.c.lede': 'Play goes in turn, <strong>clockwise</strong>. When it is your turn, you go through the steps in order – <strong>play or pick up</strong> (step 2 or 3), then refill.',
@@ -241,8 +242,8 @@
 
     'rgl.c.matrix.k1': 'On top … nothing (also after a RESET)',
     'rgl.c.matrix.anyCard': 'Play <strong>any</strong> card.',
-    'rgl.c.matrix.k2': '… a number (e.g. 16)',
-    'rgl.c.matrix.v2': 'Play a number <strong>16 or higher</strong> – or a magic card.',
+    'rgl.c.matrix.k2': '… a number (e.g. 14)',
+    'rgl.c.matrix.v2': 'Play a number <strong>14 or higher</strong> – or a magic card.',
     'rgl.c.matrix.k3': '… a 15 (magic lock)',
     'rgl.c.matrix.v3': 'Only a number <strong>15 or higher</strong>. <strong>No</strong> magic card.',
     'rgl.c.matrix.k4': '… a 17 (colour lock)',
