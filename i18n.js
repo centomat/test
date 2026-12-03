@@ -39,7 +39,7 @@
     'dsg.h1': '1. Controller',
     'dsg.controller': 'The controller for data processing on this website is Vincent Kamin, Vantoro Games, Rochusweg 41, 33102 Paderborn, Germany, email: <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>.',
     'dsg.h2': '2. In brief',
-    'dsg.brief': 'This website is deliberately simple: there are <strong>no cookies</strong>, <strong>no user accounts</strong>, <strong>no forms</strong>, <strong>no advertising</strong> and <strong>no analytics or tracking services</strong>. No fonts, scripts or images are loaded from third-party servers.',
+    'dsg.brief': 'This website is deliberately simple: there are <strong>no cookies</strong>, <strong>no user accounts</strong>, <strong>no forms</strong>, <strong>no advertising</strong> and <strong>no analytics or tracking services</strong>. No fonts, scripts or images are loaded from third-party servers. When you place an order, you are forwarded to Stripe’s payment page (see sections 6 and 7).',
     'dsg.h3': '3. Hosting (GitHub Pages)',
     'dsg.hosting1': 'The website is delivered via <strong>GitHub Pages</strong> (provider: GitHub Inc., USA). When you visit the page, the hosting provider processes technically necessary connection data, in particular your <strong>IP address</strong>, the date and time of the request, the requested page, the amount of data transferred, and browser and operating-system information, in order to deliver the page and keep it secure. We ourselves have no access to this data and do not evaluate it.',
     'dsg.hosting2': 'The legal basis is our legitimate interest in providing the website securely and reliably (Art. 6(1)(f) GDPR). As GitHub is based in the USA, data may be transferred to the USA; the provider relies on safeguards such as the EU-US Data Privacy Framework or standard contractual clauses. More in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a>.',
@@ -47,16 +47,51 @@
     'dsg.dns': 'The domain <em>lucky-shutdown.com</em> is managed through the DNS service of <strong>Cloudflare</strong> (Cloudflare, Inc., USA). Cloudflare answers the request which server belongs to the domain. The page content itself does not pass through Cloudflare. The legal basis is Art. 6(1)(f) GDPR (reliable operation of the domain). More information: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s privacy policy</a>.',
     'dsg.h5': '5. Contact by email or phone',
     'dsg.mail': 'If you email us or call us, we process your phone number (for calls) or your sender address, the content of your message and the time of the message in order to handle your request (Art. 6(1)(b) or (f) GDPR). Emails are stored with <strong>Zoho Mail</strong> in data centres in the EU (<a href="https://www.zoho.com/privacy.html" target="_blank" rel="noopener">Zoho’s privacy policy</a>). We delete your message once your request has been dealt with and no statutory retention obligations apply.',
-    'dsg.h6': '6. Language setting in your browser',
+    'dsg.h6o': '6. Orders',
+    'dsg.order': 'When you order Lucky Shutdown, we process the data you provide: <strong>name</strong>, <strong>delivery address</strong>, <strong>email address</strong>, your phone number if given, as well as the quantity ordered, the amount and the time of the order. We use this data to process your order, send you the goods and contact you about your order (Art. 6(1)(b) GDPR). We do <strong>not use your data for advertising</strong> and only share it with the service providers named below. We keep order data for as long as tax and commercial retention obligations require (Art. 6(1)(c) GDPR); afterwards it is deleted.',
+    'dsg.h7s': '7. Payment via Stripe',
+    'dsg.stripe1': 'Payment is handled by the payment service <strong>Stripe</strong> (Stripe Payments Europe, Limited, and Stripe Technology Europe, Limited, Dublin, Ireland). When you click “Buy now”, you are forwarded to a Stripe payment page, where you enter your contact and delivery details and your payment details. Your card or account details are received only by Stripe and, where applicable, the payment provider you choose – <strong>we do not see them</strong>. Stripe passes on your contact and delivery details to us and tells us whether the payment was successful.',
+    'dsg.stripe2': 'The legal basis is the processing of your purchase (Art. 6(1)(b) GDPR). Stripe also processes some data under its own responsibility, for example to prevent fraud and to meet legal obligations, and uses its own cookies on its payment page for this. Data may be transferred to Stripe, Inc. in the USA; Stripe relies on the EU-US Data Privacy Framework or standard contractual clauses. Our own website still sets no cookies. More in <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe’s privacy policy</a>.',
+    'dsg.h8v': '8. Shipping',
+    'dsg.ship': 'For delivery, we pass your <strong>name</strong> and <strong>delivery address</strong> on to <strong>Deutsche Post AG</strong> (Bonn) (Art. 6(1)(b) GDPR). More information: <a href="https://www.deutschepost.de/de/f/footer/datenschutz.html" target="_blank" rel="noopener">Deutsche Post privacy notice</a>.',
+    'dsg.h6': '9. Language setting in your browser',
     'dsg.lang': 'When you switch the language (German/English) at the top, the website saves your choice in your browser’s local storage so that it is kept on your next visit. It is not a cookie, the value is not sent to us and it contains no personal data. You can delete it at any time in your browser settings.',
-    'dsg.h7': '7. Your rights',
+    'dsg.h7': '10. Your rights',
     'dsg.rights': 'Under the GDPR you have the right of <strong>access</strong> (Art. 15), <strong>rectification</strong> (Art. 16), <strong>erasure</strong> (Art. 17), <strong>restriction of processing</strong> (Art. 18), <strong>data portability</strong> (Art. 20) and <strong>objection</strong> to processing based on legitimate interests (Art. 21). Simply contact us by email.',
-    'dsg.h8': '8. Right to lodge a complaint',
+    'dsg.h8': '11. Right to lodge a complaint',
     'dsg.complaint': 'You can lodge a complaint with a data protection supervisory authority. The authority responsible for us is the State Commissioner for Data Protection and Freedom of Information of North Rhine-Westphalia (<a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a>).',
-    'dsg.h9': '9. Updates',
-    'dsg.updated': 'As of: October 2026. If we add new features to the website (e.g. a shop or the online version), we will update this policy.',
+    'dsg.h9': '12. Updates',
+    'dsg.updated': 'As of: December 2026. If we add new features to the website (e.g. the online version), we will update this policy.',
 
     /* ---- Impressum (impressum.html) ---- */
+    /* ---- Danke-Seite ---- */
+    'dnk.title': 'Thank you for your order!',
+    'dnk.lede': 'Your payment has reached us. We’re glad you want to play Lucky Shutdown.',
+    'dnk.h1': 'What happens next?',
+    'dnk.s1': '<strong>Payment confirmation:</strong> You will shortly receive an email from Stripe confirming your payment. Please also check your spam folder if it doesn’t show up.',
+    'dnk.s2': '<strong>Shipping:</strong> We will send your game within <strong>2–3 working days</strong> by Deutsche Post to the delivery address you provided.',
+    'dnk.s3': '<strong>In the parcel</strong> you will find an order confirmation with all details of your purchase and your right of withdrawal.',
+    'dnk.h2': 'Questions about your order?',
+    'dnk.contact': 'Just write to us at <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>. In the meantime, you can already take a look at the <a href="./#regeln">rules</a>.',
+
+    /* ---- Widerrufsbelehrung (verbindlich ist die deutsche Fassung) ---- */
+    'wdr.title': 'Right of withdrawal',
+    'wdr.lede': 'Consumers have the following statutory right of withdrawal. This translation is provided for convenience; the German version is legally binding.',
+    'wdr.h1': 'Right of withdrawal',
+    'wdr.p1': 'You have the right to withdraw from this contract within fourteen days without giving any reason.',
+    'wdr.p2': 'The withdrawal period will expire after fourteen days from the day on which you acquire, or a third party other than the carrier and indicated by you acquires, physical possession of the goods.',
+    'wdr.p3': 'To exercise the right of withdrawal, you must inform us (Vantoro Games, owner: Vincent Kamin, Rochusweg 41, 33102 Paderborn, Germany, email: <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>, phone: +49 177 2672384) of your decision to withdraw from this contract by an unequivocal statement (e.g. a letter sent by post or an email). You may use the attached model withdrawal form, but it is not obligatory.',
+    'wdr.p4': 'To meet the withdrawal deadline, it is sufficient for you to send your communication concerning your exercise of the right of withdrawal before the withdrawal period has expired.',
+    'wdr.h2': 'Effects of withdrawal',
+    'wdr.p5': 'If you withdraw from this contract, we shall reimburse to you all payments received from you, including the costs of delivery (with the exception of the supplementary costs resulting from your choice of a type of delivery other than the least expensive type of standard delivery offered by us), without undue delay and in any event not later than fourteen days from the day on which we are informed about your decision to withdraw from this contract. We will carry out such reimbursement using the same means of payment as you used for the initial transaction, unless you have expressly agreed otherwise; in any event, you will not incur any fees as a result of such reimbursement.',
+    'wdr.p6': 'We may withhold reimbursement until we have received the goods back or you have supplied evidence of having sent back the goods, whichever is the earliest.',
+    'wdr.p7': 'You shall send back the goods or hand them over to us without undue delay and in any event not later than fourteen days from the day on which you communicate your withdrawal from this contract to us. The deadline is met if you send back the goods before the period of fourteen days has expired.',
+    'wdr.p8': 'You will have to bear the direct cost of returning the goods.',
+    'wdr.p9': 'You are only liable for any diminished value of the goods resulting from the handling other than what is necessary to establish the nature, characteristics and functioning of the goods.',
+    'wdr.h3': 'Model withdrawal form',
+    'wdr.p10': '(Complete and return this form only if you wish to withdraw from the contract.)',
+    'wdr.form': 'To Vantoro Games, owner: Vincent Kamin, Rochusweg 41, 33102 Paderborn, Germany, email: info@lucky-shutdown.com<br><br>I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract of sale of the following goods (*)/for the provision of the following service (*)<br><br>– Ordered on (*)/received on (*)<br>– Name of consumer(s)<br>– Address of consumer(s)<br>– Signature of consumer(s) (only if this form is notified on paper)<br>– Date<br><br>(*) Delete as appropriate.',
+
     'imp.title': 'Imprint',
     'imp.lede': 'Information pursuant to § 5 German Digital Services Act (DDG)',
     'imp.provider': 'Provider',
@@ -67,6 +102,7 @@
     'imp.phone': 'Phone:',
     'imp.back': 'Back to the home page',
     'footer.privacy': 'Privacy policy',
+    'footer.withdrawal': 'Right of withdrawal',
 
     /* ---- Alt-Texte fuer Kartenbilder (mehrfach verwendet) ---- */
     'alt.zahl21': 'Number card 21',
@@ -180,9 +216,15 @@
 
 
     'idx.buy.title': 'Buy Lucky Shutdown',
-    'idx.buy.p': 'The physical edition is coming soon. Questions? Send us an email.',
-    'idx.buy.cta': 'Ask by email',
-    'idx.buy.note': 'Shop coming soon – this area is reserved for the future checkout',
+    'idx.buy.ship': 'plus €2.00 shipping',
+    'idx.buy.f1': 'Card game with 48 cards and rule cards',
+    'idx.buy.f2': 'Shipped by Deutsche Post within Germany',
+    'idx.buy.f3': 'Delivery time: 2–3 working days',
+    'idx.buy.f4': 'Secure payment via Stripe',
+    'idx.buy.soon': 'Coming soon',
+    'idx.buy.cta': 'Buy now',
+    'idx.buy.legal': 'No VAT is charged under § 19 UStG (small business exemption). Information on your <a href="widerruf.html">right of withdrawal</a>.',
+    'idx.buy.ask': 'Questions? Write to us: <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>',
 
 
     /* Wie oft jede Karte im Deck vorkommt - dieselben Keys werden auf
@@ -315,7 +357,9 @@
   var PAGE_TITLES_EN = {
     index: 'Lucky Shutdown – Card Game',
     impressum: 'Imprint – Lucky Shutdown',
-    datenschutz: 'Privacy policy – Lucky Shutdown'
+    datenschutz: 'Privacy policy – Lucky Shutdown',
+    danke: 'Thank you for your order – Lucky Shutdown',
+    widerruf: 'Right of withdrawal – Lucky Shutdown'
   };
 
   var ATTRS = ['alt', 'aria-label', 'placeholder'];

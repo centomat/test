@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danke für deine Bestellung – Lucky Shutdown</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="danke">
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="./">Lucky Shutdown</a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" data-i18n-aria-label="lang.ariaLabel" aria-label="Sprache wählen">
+        <button type="button" class="lang-btn is-active" data-lang="de" aria-pressed="true"><span class="lang-flag">🇩🇪</span><span class="lang-code">DE</span></button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false"><span class="lang-flag">🇬🇧</span><span class="lang-code">EN</span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section style="min-height:60vh">
+  <div class="wrap-narrow">
+    <h1 data-i18n="dnk.title" style="margin-bottom:8px">Danke für deine Bestellung!</h1>
+    <p data-i18n="dnk.lede" style="color:var(--ink-soft);margin-bottom:24px">Deine Zahlung ist bei uns angekommen. Schön, dass du Lucky Shutdown spielen willst.</p>
+    <h2 data-i18n="dnk.h1" style="font-size:20px;margin:32px 0 8px">Wie geht es weiter?</h2>
+    <ol class="thanks-steps" style="line-height:1.7">
+      <li data-i18n="dnk.s1"><strong>Zahlungsbestätigung:</strong> Du bekommst gleich eine E-Mail von Stripe mit deiner Zahlungsbestätigung. Schau auch im Spam-Ordner nach, falls sie nicht auftaucht.</li>
+      <li data-i18n="dnk.s2"><strong>Versand:</strong> Wir verschicken dein Spiel innerhalb von <strong>2–3 Werktagen</strong> mit der Deutschen Post an die Lieferadresse, die du angegeben hast.</li>
+      <li data-i18n="dnk.s3"><strong>Im Paket</strong> findest du eine Bestellbestätigung mit allen Angaben zu deinem Kauf und zu deinem Widerrufsrecht.</li>
+    </ol>
+    <h2 data-i18n="dnk.h2" style="font-size:20px;margin:32px 0 8px">Fragen zu deiner Bestellung?</h2>
+    <p data-i18n="dnk.contact" style="line-height:1.7">Schreib uns einfach an <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>. Bis dahin: Die <a href="./#regeln">Spielregeln</a> kannst du dir schon mal ansehen.</p>
+    <p style="margin-top:40px"><a class="link-arrow" href="./" data-i18n="imp.back">Zurück zur Startseite</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span>&copy; 2026 Lucky Shutdown</span>
+      <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+      <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      <a href="widerruf.html" data-i18n="footer.withdrawal">Widerruf</a>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>

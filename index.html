@@ -478,9 +478,19 @@
 <section id="kaufen" class="buy-cta">
   <div class="wrap">
     <h2 data-i18n="idx.buy.title">Lucky Shutdown kaufen</h2>
-    <p data-i18n="idx.buy.p">Die physische Ausgabe erscheint bald. Fragen dazu? Schreib uns eine E-Mail.</p>
-    <a class="btn btn-primary btn-lg" style="background:var(--gold-bright);color:var(--ink)" href="mailto:info@lucky-shutdown.com" data-i18n="idx.buy.cta">Per E-Mail nachfragen</a>
-    <p class="placeholder-note" style="margin-top:22px" data-i18n="idx.buy.note">Shop folgt – dieser Bereich ist für die spätere Kaufabwicklung vorgesehen</p>
+    <p class="buy-price"><span class="buy-amount">10,00&nbsp;€</span> <span class="buy-ship" data-i18n="idx.buy.ship">zzgl. 2,00&nbsp;€ Versand</span></p>
+    <ul class="buy-facts">
+      <li data-i18n="idx.buy.f1">Kartenspiel mit 48 Karten und Regelkarten</li>
+      <li data-i18n="idx.buy.f2">Versand mit der Deutschen Post innerhalb Deutschlands</li>
+      <li data-i18n="idx.buy.f3">Lieferzeit: 2–3 Werktage</li>
+      <li data-i18n="idx.buy.f4">Sichere Bezahlung über Stripe</li>
+    </ul>
+    <!-- VERKAUFSSTART: dieses <span> durch den Kauf-Link ersetzen:
+         <a class="btn btn-primary btn-lg buy-btn" href="STRIPE-ZAHLUNGSLINK" data-i18n="idx.buy.cta">Jetzt kaufen</a>
+         und in der Navigation .nav-buy die Klasse is-soon entfernen + Text "Jetzt kaufen" -->
+    <span class="btn btn-lg buy-btn is-disabled" aria-disabled="true" data-i18n="idx.buy.soon">Bald erhältlich</span>
+    <p class="buy-legal" data-i18n="idx.buy.legal">Gemäß §&nbsp;19 UStG wird keine Umsatzsteuer berechnet. Informationen zu deinem <a href="widerruf.html">Widerrufsrecht</a>.</p>
+    <p class="buy-ask" data-i18n="idx.buy.ask">Fragen? Schreib uns: <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a></p>
   </div>
 </section>
 
@@ -501,6 +511,7 @@
       <span>&copy; 2026 Lucky Shutdown</span>
       <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
       <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      <a href="widerruf.html" data-i18n="footer.withdrawal">Widerruf</a>
     </div>
   </div>
 </footer>
