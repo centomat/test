@@ -24,7 +24,7 @@
     'nav.rules': 'Rules',
     'nav.cards': 'All Cards',
     'nav.online': 'Play Online',
-    'nav.buy': 'Coming Soon',
+    'nav.buy': 'Buy now',
     'nav.menuLabel': 'Menu',
     'lang.ariaLabel': 'Choose language',
 
