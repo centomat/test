@@ -178,8 +178,8 @@
 
     /* ================= index.html ================= */
     'idx.hero.tagline': 'The fast-paced discard card game for 2–5 players: play smart, force colours, unleash magic cards at the perfect moment – and be the first to get rid of all your cards.',
-    'idx.hero.box3dLabel': '3D view of the card game in its clear plastic case, drag to rotate',
-    'idx.hero.dragHint': 'Drag to rotate',
+    'idx.hero.box3dLabel': '3D view of the card game in its clear plastic case, drag the logo to rotate',
+    'idx.hero.dragHint': 'Drag the logo to rotate',
     'idx.hero.cta.howto': 'How a game works',
     'idx.hero.cta.rules': 'Rules',
     'idx.hero.cta.cards': 'View all cards',

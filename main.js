@@ -33,6 +33,8 @@
 (function box3d() {
   var stage = document.getElementById('box3dStage');
   var cube = document.getElementById('box3dCube');
+  // Touch: nur am Logo drehen, damit man auf dem Handy an der Animation vorbeiscrollen kann
+  var grip = document.getElementById('box3dGrip') || stage;
   if (!stage || !cube) return;
 
   var rotX = -12, rotY = -28;
@@ -57,9 +59,10 @@
   stage.addEventListener('mousedown', function (e) { start(e.clientX, e.clientY); e.preventDefault(); });
   window.addEventListener('mousemove', function (e) { move(e.clientX, e.clientY); });
   window.addEventListener('mouseup', end);
-  stage.addEventListener('touchstart', function (e) { var t = e.touches[0]; start(t.clientX, t.clientY); }, { passive: true });
-  stage.addEventListener('touchmove', function (e) { var t = e.touches[0]; move(t.clientX, t.clientY); }, { passive: true });
-  stage.addEventListener('touchend', end);
+  grip.addEventListener('touchstart', function (e) { var t = e.touches[0]; start(t.clientX, t.clientY); }, { passive: true });
+  grip.addEventListener('touchmove', function (e) { var t = e.touches[0]; move(t.clientX, t.clientY); }, { passive: true });
+  grip.addEventListener('touchend', end);
+  grip.addEventListener('touchcancel', end);
 
   function tick(ts) {
     if (!dragging && ts - lastInteraction > 1400) { rotY += 0.12; apply(); }

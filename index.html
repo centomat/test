@@ -43,8 +43,9 @@
     </p>
 
     <div class="box3d-wrap">
-      <div class="box3d-stage" id="box3dStage" data-i18n-aria-label="idx.hero.box3dLabel" aria-label="3D-Ansicht des Kartenspiels im Klarsichtetui, ziehen zum Drehen">
+      <div class="box3d-stage" id="box3dStage" data-i18n-aria-label="idx.hero.box3dLabel" aria-label="3D-Ansicht des Kartenspiels im Klarsichtetui, am Logo ziehen zum Drehen">
         <div class="case-shadow"></div>
+        <div class="box3d-grip" id="box3dGrip" aria-hidden="true"></div>
         <div class="box3d-cube" id="box3dCube">
           <!-- Kartenstapel: Deckblatt vorn, Rückseite einer Spielkarte hinten, Kartenkanten an den Seiten -->
           <div class="stack face-front"><img src="assets/case/deckblatt.svg" data-i18n-alt="alt.caseFront" alt="Deckblatt des Kartenspiels" draggable="false"></div>
@@ -63,7 +64,7 @@
         </div>
       </div>
     </div>
-    <p class="drag-hint" data-i18n="idx.hero.dragHint">Ziehen zum Drehen</p>
+    <p class="drag-hint" data-i18n="idx.hero.dragHint">Am Logo ziehen zum Drehen</p>
 
     <div class="cta-row">
       <a class="btn btn-secondary btn-lg" href="#ablauf" data-i18n="idx.hero.cta.howto">So läuft eine Partie</a>
