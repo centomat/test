@@ -24,6 +24,7 @@
     'nav.rules': 'Rules',
     'nav.cards': 'All Cards',
     'nav.online': 'Play Online',
+    'nav.buyMenu': 'Buy now',
     'nav.buy': 'Buy now',
     'nav.menuLabel': 'Menu',
     'lang.ariaLabel': 'Choose language',
@@ -182,6 +183,7 @@
     'idx.hero.cta.howto': 'How a game works',
     'idx.hero.cta.rules': 'Rules',
     'idx.hero.cta.cards': 'View all cards',
+    'idx.hero.cta.buy': 'Buy now',
 
     'idx.ablauf.eyebrow': 'In 30 seconds',
     'idx.ablauf.title': 'How a game works',
