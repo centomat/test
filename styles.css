@@ -819,5 +819,12 @@ h2.section-title {
 .buy-cta .buy-legal a, .buy-cta .buy-ask a { color: var(--gold-bright); }
 
 /* Danke-Seite & Widerrufsformular */
-.thanks-steps li { margin-bottom: 10px; }
+/* Danke-Seite nach dem Kauf */
+.thanks { text-align: center; padding: 64px 0 84px; min-height: 64vh; background: radial-gradient(ellipse at 50% 25%, var(--gold-wash), transparent 60%); }
+.thanks-pop { font-size: 96px; line-height: 1; display: inline-block; margin-bottom: 22px; animation: thanks-pop .8s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes thanks-pop { 0% { transform: scale(.2) rotate(-40deg); opacity: 0; } 100% { transform: scale(1) rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .thanks-pop { animation: none; } }
+.thanks h1 { font-size: clamp(34px, 7vw, 52px); margin: 0 0 12px; letter-spacing: -0.02em; text-wrap: balance; }
+.thanks-lede { max-width: 430px; margin: 0 auto 28px; color: var(--ink-soft); font-size: 17px; line-height: 1.6; }
+.thanks-small { font-size: 13.5px; color: var(--ink-mute); margin: 26px auto 0; }
 .withdrawal-form { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 12px; background: rgba(255,255,255,0.4); }
