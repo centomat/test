@@ -67,7 +67,7 @@
     /* ---- Impressum (impressum.html) ---- */
     /* ---- Danke-Seite ---- */
     'dnk.title': 'Thanks! Time to shuffle soon.',
-    'dnk.lede': 'We've received your order. In <strong>2–3 working days</strong> Lucky Shutdown will be on your table.',
+    'dnk.lede': 'We've received your order. In <strong>2–5 working days</strong> Lucky Shutdown will be on your table.',
     'dnk.cta': 'Learn the rules in the meantime',
     'dnk.small': 'Your confirmation is on its way by email. Questions? <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>',
 
@@ -218,7 +218,7 @@
     'idx.buy.ship': 'plus €2.90 shipping',
     'idx.buy.f1': 'Card game with 48 cards and rule cards',
     'idx.buy.f2': 'Shipped by Deutsche Post within Germany',
-    'idx.buy.f3': 'Delivery time: 2–3 working days',
+    'idx.buy.f3': 'Delivery time: 2–5 working days',
     'idx.buy.f4': 'Secure payment via Stripe',
     'idx.buy.soon': 'Coming soon',
     'idx.buy.cta': 'Buy now',
