@@ -67,7 +67,7 @@
     /* ---- Impressum (impressum.html) ---- */
     /* ---- Danke-Seite ---- */
     'dnk.title': 'Thanks! Time to shuffle soon.',
-    'dnk.lede': 'We've received your order. In <strong>2–5 working days</strong> Lucky Shutdown will be on your table.',
+    'dnk.lede': 'We\'ve received your order. In <strong>2–5 working days</strong> Lucky Shutdown will be on your table.',
     'dnk.cta': 'Learn the rules in the meantime',
     'dnk.small': 'Your confirmation is on its way by email. Questions? <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>',
 
