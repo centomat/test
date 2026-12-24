@@ -837,13 +837,12 @@ h2.section-title {
 .site-footer .footer-withdraw a { display: inline-block; padding: 9px 16px; border: 1px solid rgba(246,241,228,0.45); border-radius: 999px; color: var(--cream); font-weight: 600; font-size: 14px; }
 .site-footer .footer-withdraw a:hover { border-color: var(--cream); }
 
-/* EU-Gewaehrleistungsmitteilung (Pflicht seit 27.09.2026): Originalgrafik, farbig, unveraendert */
-.eu-guarantee { margin: 28px auto 8px; max-width: 440px; }
-/* Desktop: Label ruhig neben Preis und Button statt darunter */
-@media (min-width: 900px) {
-  .buy-grid { display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 56px; align-items: center; max-width: 980px; margin: 0 auto; }
-  .buy-grid .eu-guarantee { margin: 0; max-width: none; }
-}
-.eu-guarantee a { display: block; background: #fff; border-radius: 10px; overflow: hidden; }
-.eu-guarantee img { display: block; width: 100%; height: auto; }
-.eu-guarantee figcaption { margin-top: 8px; font-size: 13px; color: rgba(246,241,228,0.7); text-align: center; }
+/* EU-Gewaehrleistungsmitteilung: Verweis im Kaufbereich, Originalgrafik im Dialog */
+.eu-guarantee-link { margin: -14px auto 14px !important; }
+.eu-guarantee-btn { background: none; border: 0; padding: 4px 2px; font: inherit; font-size: 14px; color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.eu-guarantee-btn::before { content: "🛡 "; text-decoration: none; display: inline-block; margin-right: 4px; }
+.eu-dialog { padding: 0; border: 0; border-radius: 12px; width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; background: #fff; }
+.eu-dialog::backdrop { background: rgba(20,22,26,0.7); }
+.eu-dialog img { display: block; width: 100%; height: auto; }
+.eu-dialog-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #fff; border-bottom: 1px solid #e5e5e5; color: #14161A; }
+.eu-dialog-close { background: none; border: 0; font-size: 26px; line-height: 1; cursor: pointer; color: #14161A; padding: 0 4px; }

@@ -71,3 +71,12 @@
   apply();
   requestAnimationFrame(tick);
 })();
+
+// EU-Gewaehrleistungsmitteilung im Dialog anzeigen
+(function () {
+  var dlg = document.getElementById('euDialog');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  document.querySelectorAll('[data-eu-open]').forEach(function (b) { b.addEventListener('click', function () { dlg.showModal(); }); });
+  dlg.querySelectorAll('[data-eu-close]').forEach(function (b) { b.addEventListener('click', function () { dlg.close(); }); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+})();
