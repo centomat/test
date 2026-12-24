@@ -269,7 +269,7 @@
     'rgl.b.step3': '<strong>Deal the remaining hand cards.</strong> Then give each player <strong>6 more cards</strong>. You may look at your own.',
     'rgl.b.step4': '<strong>Choose the face-up table cards.</strong> Each player picks <strong>3</strong> of these 6 cards and places them <strong>face up on top of the 3 face-down cards</strong>. The remaining 3 cards stay as your <strong>starting hand</strong>.',
     'rgl.b.step5': '<strong>Form the draw pile.</strong> All undealt cards form the face-down <span class="term">draw pile</span>. Next to it there is room for the <span class="term">discard pile</span> – which starts empty.',
-    'rgl.b.step6': '<strong>Determine the starting player.</strong> In the first game, whoever holds the <strong>lowest regular number card</strong> starts (magic cards do not count; in case of a tie, you decide who starts); he does not have to play that card. From the second game on, the player <strong>to the right of the previous loser</strong> always starts – so the loser plays last.',
+    'rgl.b.step6': '<strong>Determine the starting player.</strong> In the first game, whoever holds the <strong>lowest regular number card</strong> starts (magic cards do not count; in case of a tie, you decide who starts); he does not have to play that card. From the second game on, the player <strong>to the right of the previous loser</strong> always starts.',
     'rgl.b.resultChip': 'Per player at the start: 3 face-down · 3 face-up · 3 in hand',
     'rgl.b.firstGame': '<strong>First game:</strong> We recommend reading the rules once in full beforehand. To get started, <a href="#spielzug">“How each turn works” and “What may you play?”</a> are enough.',
 
