@@ -76,7 +76,7 @@
 (function () {
   var dlg = document.getElementById('euDialog');
   if (!dlg || typeof dlg.showModal !== 'function') return;
-  document.querySelectorAll('[data-eu-open]').forEach(function (b) { b.addEventListener('click', function () { dlg.showModal(); }); });
+  document.querySelectorAll('[data-eu-open]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); dlg.showModal(); }); });
   dlg.querySelectorAll('[data-eu-close]').forEach(function (b) { b.addEventListener('click', function () { dlg.close(); }); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 })();
