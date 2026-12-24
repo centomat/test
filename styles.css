@@ -828,3 +828,11 @@ h2.section-title {
 .thanks-lede { max-width: 430px; margin: 0 auto 28px; color: var(--ink-soft); font-size: 17px; line-height: 1.6; }
 .thanks-small { font-size: 13.5px; color: var(--ink-mute); margin: 26px auto 0; }
 .withdrawal-form { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 12px; background: rgba(255,255,255,0.4); }
+
+/* Online-Widerruf (Pflicht nach § 356a BGB): gut sichtbar, von Impressum/Datenschutz abgesetzt */
+.online-withdrawal { margin: 24px 0 8px; padding: 22px 24px; border: 1.5px solid var(--ink); border-radius: 14px; background: var(--cream-2); }
+.online-withdrawal h2 { font-size: 20px; margin: 0 0 6px; }
+.online-withdrawal p { margin: 0 0 16px; line-height: 1.6; }
+.footer-withdraw { margin: 0 0 22px; }
+.site-footer .footer-withdraw a { display: inline-block; padding: 9px 16px; border: 1px solid rgba(246,241,228,0.45); border-radius: 999px; color: var(--cream); font-weight: 600; font-size: 14px; }
+.site-footer .footer-withdraw a:hover { border-color: var(--cream); }
