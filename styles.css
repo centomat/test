@@ -839,6 +839,11 @@ h2.section-title {
 
 /* EU-Gewaehrleistungsmitteilung (Pflicht seit 27.09.2026): Originalgrafik, farbig, unveraendert */
 .eu-guarantee { margin: 28px auto 8px; max-width: 440px; }
+/* Desktop: Label ruhig neben Preis und Button statt darunter */
+@media (min-width: 900px) {
+  .buy-grid { display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 56px; align-items: center; max-width: 980px; margin: 0 auto; }
+  .buy-grid .eu-guarantee { margin: 0; max-width: none; }
+}
 .eu-guarantee a { display: block; background: #fff; border-radius: 10px; overflow: hidden; }
 .eu-guarantee img { display: block; width: 100%; height: auto; }
 .eu-guarantee figcaption { margin-top: 8px; font-size: 13px; color: rgba(246,241,228,0.7); text-align: center; }

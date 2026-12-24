@@ -231,7 +231,7 @@
     'idx.buy.soon': 'Coming soon',
     'idx.buy.cta': 'Buy now',
     'idx.buy.legal': 'No VAT is charged under § 19 UStG (small business exemption). Information on your <a href="widerruf.html">right of withdrawal</a>.',
-    'idx.buy.euCap': 'Statutory guarantee (official EU notice, in German) – tap to enlarge',
+    'idx.buy.euCap': 'Statutory guarantee (official EU notice, in German) – open to enlarge',
     'idx.buy.euAlt': 'EU notice “Statutory guarantee”: at least two years of legal guarantee of conformity for goods sold in the European Union. Sellers are liable for any lack of conformity that existed at delivery and becomes apparent within this period, and must offer free repair or replacement, in certain cases a price reduction or full refund. More information: europa.eu/youreurope/guarantees',
     'idx.buy.ask': 'Questions? Write to us: <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>',
 
