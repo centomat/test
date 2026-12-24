@@ -836,3 +836,9 @@ h2.section-title {
 .footer-withdraw { margin: 0 0 22px; }
 .site-footer .footer-withdraw a { display: inline-block; padding: 9px 16px; border: 1px solid rgba(246,241,228,0.45); border-radius: 999px; color: var(--cream); font-weight: 600; font-size: 14px; }
 .site-footer .footer-withdraw a:hover { border-color: var(--cream); }
+
+/* EU-Gewaehrleistungsmitteilung (Pflicht seit 27.09.2026): Originalgrafik, farbig, unveraendert */
+.eu-guarantee { margin: 28px auto 8px; max-width: 440px; }
+.eu-guarantee a { display: block; background: #fff; border-radius: 10px; overflow: hidden; }
+.eu-guarantee img { display: block; width: 100%; height: auto; }
+.eu-guarantee figcaption { margin-top: 8px; font-size: 13px; color: rgba(246,241,228,0.7); text-align: center; }
