@@ -70,7 +70,7 @@
     /* ---- Impressum (impressum.html) ---- */
     /* ---- Danke-Seite ---- */
     'dnk.title': 'Thanks! Time to shuffle soon.',
-    'dnk.lede': 'We\'ve received your order. In <strong>2–5 working days</strong> Lucky Shutdown will be on your table.',
+    'dnk.lede': 'We\'ve received your order. Lucky Shutdown will usually be on your table within <strong>2–5 working days</strong>.',
     'dnk.cta': 'Learn the rules in the meantime',
     'dnk.small': 'Your confirmation is on its way by email. Questions? <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a>',
 
@@ -99,6 +99,10 @@
     'ki.h10': "10. Dispute resolution",
     'ki.p11': "We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board. If there is a problem, please contact us directly and we will find a solution.",
     'footer.custinfo': "Customer information",
+    'nf.title': 'This card isn’t in the deck.',
+    'nf.p': 'The page you are looking for doesn’t exist (anymore). Maybe one of these will help.',
+    'nf.home': 'Go to home page',
+    'nf.rules': 'Go to the rules',
     'wdr.title': 'Right of withdrawal',
     'wdr.lede': 'Consumers have the following statutory right of withdrawal. This translation is provided for convenience; the German version is legally binding.',
     'wdr.pdf': 'Withdrawal information and form as PDF (German)',
@@ -228,7 +232,7 @@
 
     'idx.physisch.eyebrow': 'Physical &amp; digital',
     'idx.physisch.title': 'One deck, 48 cards, real tabletop feel – or would you rather play on screen?',
-    'idx.physisch.lede': 'Lucky Shutdown comes in two forms: to hold at the table – shuffle, deal, play – or digitally, whichever you prefer.',
+    'idx.physisch.lede': 'Lucky Shutdown is made to hold at the table – shuffle, deal, play. Soon you will also be able to play it digitally in your browser.',
     'idx.path1.kicker': 'Physical version',
     'idx.path1.h': 'Play at the table',
     'idx.path1.p': 'The complete rules for the physical version – setup, turns and special cases. Structured for quick lookup.',
@@ -250,7 +254,7 @@
     'idx.buy.ship': 'plus €2.90 shipping',
     'idx.buy.f1': 'Card game with 48 cards and rule cards',
     'idx.buy.f2': 'Shipped by Deutsche Post within Germany',
-    'idx.buy.f3': 'Delivery time: 2–5 working days',
+    'idx.buy.f3': 'Delivery time: usually 2–5 working days',
     'idx.buy.f4': 'Secure payment via Stripe',
     'idx.buy.soon': 'Coming soon',
     'idx.buy.cta': 'Buy now',
@@ -307,7 +311,7 @@
     'rgl.b.step5': '<strong>Form the draw pile.</strong> All undealt cards form the face-down <span class="term">draw pile</span>. Next to it there is room for the <span class="term">discard pile</span> – which starts empty.',
     'rgl.b.step6': '<strong>Determine the starting player.</strong> In the first game, whoever holds the <strong>lowest regular number card</strong> starts (magic cards do not count; in case of a tie, you decide who starts); he does not have to play that card. From the second game on, the player <strong>to the right of the previous loser</strong> always starts.',
     'rgl.b.resultChip': 'Per player at the start: 3 face-down · 3 face-up · 3 in hand',
-    'rgl.b.firstGame': '<strong>First game:</strong> We recommend reading the rules once in full beforehand. To get started, <a href="#spielzug">“How each turn works” and “What may you play?”</a> are enough.',
+    'rgl.b.firstGame': '<strong>First game:</strong> We recommend reading the rules once in full beforehand. To get started, the section <a href="#spielzug">“The turn”</a> is enough.',
 
     'rgl.c.title': 'Taking a Turn',
     'rgl.c.lede': 'Play goes in turn, <strong>clockwise</strong>. When it is your turn, you go through the steps in order – <strong>play or pick up</strong> (step 2 or 3), then refill.',

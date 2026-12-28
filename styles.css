@@ -15,7 +15,7 @@
   --cyan-glow: #5CE4F2;
   --ink: #14161A;
   --ink-soft: #55585F;
-  --ink-mute: #8A8D94;
+  --ink-mute: #5F6269; /* vorher #8A8D94 – zu wenig Kontrast (WCAG 4,5:1) */
   --cream: #F6F1E4;
   --cream-2: #FBF8F0;          /* leicht hellerer Cream für abgesetzte Flächen */
   --cream-shadow: #E7DFC9;
@@ -226,7 +226,12 @@ a { color: inherit; }
   /* Auf sehr schmalen Screens reicht der Platz nicht fuer Umschalter +
      "Bald erhaeltlich" + Menü-Knopf nebeneinander - die (ohnehin nicht
      klickbare) Badge weicht hier, damit Umschalter und Menü nicht verschwinden. */
-  .nav-buy { display: none; }
+  /* Kaufbutton bleibt sichtbar; Umschalter und Abstaende werden enger */
+  .nav-right { gap: 6px; }
+  .lang-btn { padding: 5px 6px; }
+  .nav-buy { padding: 6px 9px; font-size: 11px; }
+  .nav-logo { font-size: 15px; letter-spacing: -0.01em; }
+  .nav .wrap { padding-left: 16px; padding-right: 16px; }
 }
 
 /* =========================================================================
@@ -423,7 +428,7 @@ h2.section-title {
   text-align: center;
   font-size: 12.5px; font-weight: 500;
   color: var(--ink-mute);
-  margin: 26px 0 36px;
+  margin: 40px 0 36px;
   letter-spacing: 0.01em;
 }
 
@@ -846,3 +851,17 @@ h2.section-title {
 .eu-dialog img { display: block; width: 100%; height: auto; }
 .eu-dialog-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #fff; border-bottom: 1px solid #e5e5e5; color: #14161A; }
 .eu-dialog-close { background: none; border: 0; font-size: 26px; line-height: 1; cursor: pointer; color: #14161A; padding: 0 4px; }
+
+/* Lange Ueberschriften (z. B. "Datenschutzerklaerung") laufen auf kleinen Handys nicht ueber den Rand */
+h1 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 400px) { .wrap-narrow h1 { font-size: clamp(26px, 8.4vw, 34px); } }
+/* Bedienbarkeit: groessere Klickflaeche fuer Footer-Links */
+.site-footer .footer-bottom a { display: inline-block; padding: 6px 2px; }
+/* Fehlerseite */
+.notfound { text-align: center; padding: 96px 0 120px; min-height: 60vh; }
+.notfound .nf-code { font-family: 'Arial Black', 'Helvetica Neue', sans-serif; font-size: clamp(64px, 18vw, 120px); line-height: 1; margin: 0; }
+.notfound .nf-code .a { color: var(--amber); } .notfound .nf-code .c { color: var(--cyan); }
+.notfound p { color: var(--ink-soft); font-size: 17px; margin: 18px auto 28px; max-width: 420px; }
+
+/* Sehr kleine Displays (320 px): Kaufen steht dann im Menue */
+@media (max-width: 340px) { .nav-buy { display: none; } }

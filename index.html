@@ -2,10 +2,24 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lucky Shutdown – Kartenspiel</title>
-<meta name="description" content="Lucky Shutdown ist ein schnelles Ablege-Kartenspiel: clever ablegen, Farben erzwingen, Magic-Karten im richtigen Moment ausspielen. Spielregeln, alle Karten und die Online-Version.">
-<link rel="stylesheet" href="styles.css?v=20261224b">
+<meta name="description" content="Lucky Shutdown ist ein schnelles Ablege-Kartenspiel: clever ablegen, Farben erzwingen, Magic-Karten im richtigen Moment ausspielen. Spielregeln, alle Karten und direkt bestellen.">
+<link rel="canonical" href="https://lucky-shutdown.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lucky Shutdown">
+<meta property="og:title" content="Lucky Shutdown – Das Kartenspiel">
+<meta property="og:description" content="Schnelles Ablege-Kartenspiel mit 48 Karten: clever ablegen, Farben erzwingen, Magic-Karten im richtigen Moment ausspielen.">
+<meta property="og:url" content="https://lucky-shutdown.com/">
+<meta property="og:image" content="https://lucky-shutdown.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Lucky Shutdown – Kartenspiel", "description": "Schnelles Ablege-Kartenspiel mit 48 Karten und Regelkarten.", "image": "https://lucky-shutdown.com/assets/og-image.png", "brand": {"@type": "Brand", "name": "Lucky Shutdown"}, "offers": {"@type": "Offer", "price": "10.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://lucky-shutdown.com/#kaufen", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "2.90", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "DE"}}, "seller": {"@type": "Organization", "name": "Vantoro Games"}}}</script>
+<link rel="stylesheet" href="styles.css?v=20261228a">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
@@ -36,6 +50,7 @@
     </ul>
   </div>
 </nav>
+<main id="inhalt">
 
 <header class="hero">
   <div class="wrap">
@@ -86,7 +101,7 @@
     <ul class="buy-facts">
       <li data-i18n="idx.buy.f1">Kartenspiel mit 48 Karten und Regelkarten</li>
       <li data-i18n="idx.buy.f2">Versand mit der Deutschen Post innerhalb Deutschlands</li>
-      <li data-i18n="idx.buy.f3">Lieferzeit: 2–5 Werktage</li>
+      <li data-i18n="idx.buy.f3">Lieferzeit: in der Regel 2–5 Werktage</li>
       <li data-i18n="idx.buy.f4">Sichere Bezahlung über Stripe</li>
     </ul>
     <a class="btn btn-primary btn-lg buy-btn" href="https://buy.stripe.com/aFa9AS7l5ayzcCG4MPcfK00" data-i18n="idx.buy.cta">Jetzt kaufen</a>
@@ -137,8 +152,8 @@
       <p class="eyebrow" data-i18n="idx.physisch.eyebrow">Physisch &amp; digital</p>
       <h2 class="section-title" data-i18n="idx.physisch.title">Ein Deck, 48&nbsp;Karten, echtes Tischgefühl – oder am liebsten am Bildschirm?</h2>
       <p class="section-lede" data-i18n="idx.physisch.lede">
-        Lucky Shutdown gibt es in zwei Ausführungen: zum Anfassen am Tisch – mischen,
-        austeilen, loslegen – oder digital, ganz wie du magst.
+        Lucky Shutdown gibt es zum Anfassen am Tisch – mischen,
+        austeilen, loslegen. Bald kannst du es auch digital im Browser spielen.
       </p>
     </div>
 
@@ -233,7 +248,7 @@
       <li data-i18n="rgl.b.step6"><strong>Startspieler bestimmen.</strong> Im ersten Spiel beginnt, wer die <strong>niedrigste normale Zahlenkarte</strong> auf der Hand hat (Magic-Karten zählen nicht; bei Gleichstand entscheidet ihr, wer startet); er muss diese Karte nicht legen. Ab dem zweiten Spiel beginnt immer der Spieler <strong>rechts neben dem Verlierer</strong> des letzten Spiels.</li>
     </ol>
     <div class="result-chip" data-i18n="rgl.b.resultChip">Pro Spieler am Start: 3&nbsp;verdeckt · 3&nbsp;offen · 3&nbsp;auf der Hand</div>
-    <p class="first-game-note" data-i18n="rgl.b.firstGame"><strong>Erstes Spiel:</strong> Die Regeln vorher einmal komplett durchzulesen, empfiehlt sich. Zum Loslegen reichen <a href="#spielzug">„So läuft jeder Zug“ und „Was darfst du legen?“</a>.</p>
+    <p class="first-game-note" data-i18n="rgl.b.firstGame"><strong>Erstes Spiel:</strong> Die Regeln vorher einmal komplett durchzulesen, empfiehlt sich. Zum Loslegen reichen der Abschnitt <a href="#spielzug">„Der Spielzug“</a>.</p>
   </section>
 
   <!-- C -->
@@ -503,6 +518,8 @@
 </div>
 </section>
 
+</main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
@@ -527,7 +544,7 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=20261224b" defer></script>
-<script src="main.js?v=20261224b" defer></script>
+<script src="i18n.js?v=20261228a" defer></script>
+<script src="main.js?v=20261228a" defer></script>
 </body>
 </html>

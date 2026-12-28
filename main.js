@@ -64,8 +64,9 @@
   grip.addEventListener('touchend', end);
   grip.addEventListener('touchcancel', end);
 
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function tick(ts) {
-    if (!dragging && ts - lastInteraction > 1400) { rotY += 0.12; apply(); }
+    if (!dragging && !reduceMotion && ts - lastInteraction > 1400) { rotY += 0.12; apply(); }
     requestAnimationFrame(tick);
   }
   apply();

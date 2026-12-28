@@ -2,10 +2,12 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Danke für deine Bestellung – Lucky Shutdown</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=20261224b">
+<link rel="stylesheet" href="styles.css?v=20261228a">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
@@ -24,16 +26,19 @@
     </div>
   </div>
 </nav>
+<main id="inhalt">
 
 <section class="thanks">
   <div class="wrap-narrow">
     <div class="thanks-pop" aria-hidden="true">🎉</div>
     <h1 data-i18n="dnk.title">Danke! Bald wird gemischt.</h1>
-    <p class="thanks-lede" data-i18n="dnk.lede">Deine Bestellung ist eingegangen. In <strong>2–5 Werktagen</strong> liegt Lucky Shutdown bei dir auf dem Tisch.</p>
+    <p class="thanks-lede" data-i18n="dnk.lede">Deine Bestellung ist eingegangen. In der Regel liegt Lucky Shutdown in <strong>2–5 Werktagen</strong> bei dir auf dem Tisch.</p>
     <a class="btn btn-primary btn-lg" href="./#regeln" data-i18n="dnk.cta">Schon mal die Regeln lernen</a>
     <p class="thanks-small" data-i18n="dnk.small">Die Bestätigung kommt per Mail. Fragen? <a href="mailto:info@lucky-shutdown.com">info@lucky-shutdown.com</a></p>
   </div>
 </section>
+
+</main>
 
 <footer class="site-footer">
   <div class="wrap">
@@ -48,7 +53,7 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=20261224b" defer></script>
-<script src="main.js?v=20261224b" defer></script>
+<script src="i18n.js?v=20261228a" defer></script>
+<script src="main.js?v=20261228a" defer></script>
 </body>
 </html>
