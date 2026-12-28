@@ -838,6 +838,9 @@ h2.section-title {
 .online-withdrawal { margin: 24px 0 8px; padding: 22px 24px; border: 1.5px solid var(--ink); border-radius: 14px; background: var(--cream-2); }
 .online-withdrawal h2 { font-size: 20px; margin: 0 0 6px; }
 .online-withdrawal p { margin: 0 0 16px; line-height: 1.6; }
+.footer-social { margin: 0 0 18px; }
+.site-footer .footer-social a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; font-size: 15px; }
+.site-footer .footer-social svg { flex: none; }
 .footer-withdraw { margin: 0 0 22px; }
 .site-footer .footer-withdraw a { display: inline-block; padding: 9px 16px; border: 1px solid rgba(246,241,228,0.45); border-radius: 999px; color: var(--cream); font-weight: 600; font-size: 14px; }
 .site-footer .footer-withdraw a:hover { border-color: var(--cream); }

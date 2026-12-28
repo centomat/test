@@ -137,6 +137,7 @@
     'footer.privacy': 'Privacy policy',
     'footer.withdrawal': 'Right of withdrawal',
     'footer.withdrawBtn': 'Withdraw from contract',
+    'footer.instagramLabel': 'Lucky Shutdown on Instagram (opens in a new tab)',
 
     /* ---- Alt-Texte fuer Kartenbilder (mehrfach verwendet) ---- */
     'alt.zahl21': 'Number card 21',
